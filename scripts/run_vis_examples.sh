@@ -3,9 +3,9 @@ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 REPO_ROOT="$(cd "$SCRIPT_DIR/.." && pwd)"          # parent repo root
 export DIFFUSION_PLANNER="$REPO_ROOT/diffusion-planner-cbf"
 export NUPLAN_DEVKIT_ROOT="$REPO_ROOT/nuplan-devkit"
-export NUPLAN_DATA_ROOT="<NUPLAN_DATA_ROOT>"  # "/home/usr/data"
-export NUPLAN_MAPS_ROOT="<NUPLAN_MAPS_ROOT>"  # "$NUPLAN_DATA_ROOT/nuplan-v1.1/maps"
-export NUPLAN_EXP_ROOT="<NUPLAN_EXP_ROOT>"    # "$NUPLAN_DEVKIT_ROOT/exp"
+export NUPLAN_DATA_ROOT="/scratch/user/michael_rao/nuplan/dataset"
+export NUPLAN_MAPS_ROOT="/scratch/user/michael_rao/nuplan/dataset/nuplan-v1.1/maps"
+export NUPLAN_EXP_ROOT="/scratch/user/michael_rao/research/PC-Diffuser/nuplan-devkit/exp"
 
 export HYDRA_FULL_ERROR=1
 export VERBOSE=0
@@ -21,6 +21,7 @@ export ARGS_FILE="$DIFFUSION_PLANNER/checkpoints/args.json"
 export CKPT_FILE="$DIFFUSION_PLANNER/checkpoints/model.pth"
 export RUN_SIM="$NUPLAN_DEVKIT_ROOT/nuplan/planning/script/run_simulation.py"
 export LOG_DIR="$DIFFUSION_PLANNER/logs/$(date +%-m-%-d)"
+mkdir -p "$LOG_DIR" "$NUPLAN_EXP_ROOT"
 
 TS=$(date +%H-%M-%S)
 CUDA_VISIBLE_DEVICES=0 bash "$REPO_ROOT/scripts/methods/vanilla.sh"

@@ -1,6 +1,6 @@
 [submodule "AV_Diffusion_Planner_CBF"]
 	path = diffusion-planner-cbf
-	url = https://github.com/Eugene29/Diffusion_Planner.git
+	url = https://github.com/mike-rao/Diffusion_Planner_CBF.git
 [submodule "nuplan-devkit"]
 	path = nuplan-devkit
-	url = https://github.com/Eugene29/nuplan-devkit.git
+	url = https://github.com/mike-rao/nuplan-devkit.git

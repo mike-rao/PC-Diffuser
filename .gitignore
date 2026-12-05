@@ -1,1 +1,22 @@
-__pycache__
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.vscode/
+.idea/
+
+# Simulation / Slurm outputs (regenerable, large)
+logs/
+*.out
+*.err
+
+# nuPlan experiment dumps (metrics parquet, nuboard, etc.)
+nuplan-devkit/exp/
+
+# Local data / caches
+cache/
+tmp/
+*.db
+
+# OS junk
+.DS_Store

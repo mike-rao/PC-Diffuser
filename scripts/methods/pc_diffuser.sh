@@ -26,4 +26,4 @@ python "$RUN_SIM" \
     planner.diffusion_planner.config.cbf.selective_CBF=true
 
 echo; echo "=== METRIC SCORES: $METHOD ==="
-python3 "$DIFFUSION_PLANNER/scripts/show_metric_scores.py" "$NUPLAN_EXP_ROOT/exp/simulation/${CHALLENGE}_$METHOD"
+python3 "$(dirname "${BASH_SOURCE[0]}")/../show_metric_scores.py" "$NUPLAN_EXP_ROOT/exp/simulation/${CHALLENGE}_$METHOD"
